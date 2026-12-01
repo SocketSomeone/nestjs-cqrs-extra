@@ -57,8 +57,8 @@
 		"Alexey Filippov <socket.someone@gmail.com>"
 	],
 	"devDependencies": {
-		"@commitlint/cli": "21.2.4",
-		"@commitlint/config-angular": "21.2.4",
+		"@commitlint/cli": "21.3.0",
+		"@commitlint/config-angular": "21.3.0",
 		"@nats-io/transport-node": "3.5.0",
 		"@nestjs/common": "12.6.3",
 		"@nestjs/core": "12.6.3",
@@ -71,7 +71,7 @@
 		"eslint-plugin-perfectionist": "5.14.0",
 		"eslint-plugin-prettier": "5.5.7",
 		"husky": "9.1.7",
-		"lint-staged": "17.6.2",
+		"lint-staged": "17.6.3",
 		"oxlint": "1.95.0",
 		"oxlint-tsgolint": "7.0.2009",
 		"prettier": "3.10.1",
